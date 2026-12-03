@@ -12,7 +12,7 @@
 
 <p>
   <strong>Lumio Games（中文别名：Lumio 游戏）</strong>——面向高质量、商业级 AI 游戏研发的 <strong>AI Native 游戏平台与跨引擎开发者工具生态</strong>。<br>
-  适配 <strong>Claude Code · Codex · Cursor · DeepSeek Harness (DSH)</strong>｜面向开发者提供公开工具链、SDK 与免费免服务器托管｜面向玩家浏览器即点即玩。
+  适配 <strong>Claude Code · Codex · Cursor · OpenCode · DeepSeek Harness (DSH)</strong>｜面向开发者提供公开工具链、SDK 与免费免服务器托管｜面向玩家浏览器即点即玩。
 </p>
 
 <sub>
@@ -30,7 +30,7 @@
 
 ### 🛠️ 面向开发者 & AI 编程创作者
 
-用 **Claude Code / Codex / Cursor / DeepSeek Harness（DSH）** 独立做出完整游戏，从脚手架、UI、资产管理到发布托管一条龙跑通：
+用 **Claude Code / Codex / Cursor / OpenCode / DeepSeek Harness（DSH）** 独立做出完整游戏，从脚手架、UI、资产管理到发布托管一条龙跑通：
 
 - **免费免服务器托管**：打好包传到 [创作中心（lumiogames.cn/studio）](https://lumiogames.cn/studio/) 或调用作者 API 即可上线，无需自备服务器与域名。
 - **开箱即用 SDK（`@lumiogames/sdk`）**：内置登录、玩家资料授权、云存档（带并发冲突保护）、游戏数据、排行榜、成就与公屏聊天，并附带本地模拟器。
@@ -88,7 +88,7 @@
 
 ### [LumioTemplate](https://github.com/LumioGames/LumioTemplate) <sub>🚀 AI 游戏脚手架 · 源码公开</sub>
 
-面向 **Claude Code / Codex / Cursor / DeepSeek Harness（DSH）** 的跨平台游戏项目模板。把规则、美术基线、平台知识与一键打包脚本 `lumio-pack.mjs` 收进 `.spec/`，切换 Agent 零重新教学。
+面向 **Claude Code / Codex / Cursor / OpenCode / DeepSeek Harness（DSH）** 的跨平台游戏项目模板。把规则、美术基线、平台知识与一键打包脚本 `lumio-pack.mjs` 收进 `.spec/`，切换 Agent 零重新教学。
 
 <a href="https://github.com/LumioGames/LumioTemplate/stargazers"><img src="https://img.shields.io/github/stars/LumioGames/LumioTemplate?style=flat-square&color=7C8CFF&label=%E2%98%85" alt="LumioTemplate stars"></a>
 <a href="https://lumiogames.cn/studio/"><img src="https://img.shields.io/badge/Deploy-lumiogames.cn%2Fstudio-6171F0?style=flat-square" alt="Deploy to Studio"></a>
@@ -128,7 +128,7 @@
 
 ### [LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec) <sub>📜 Agent 规范框架 · MIT 开源</sub>
 
-多 Agent 规范驱动开发与对抗审查框架。把项目规则、知识与收尾门禁沉淀进 `.spec/`，支持 **Claude Code、Codex、Cursor、DeepSeek Harness（DSH）** 等任意编码 Agent，写代码的从不审自己。
+多 Agent 规范驱动开发与对抗审查框架。把项目规则、知识与收尾门禁沉淀进 `.spec/`，支持 **Claude Code、Codex、Cursor、OpenCode、DeepSeek Harness（DSH）** 等任意编码 Agent，写代码的从不审自己。
 
 <a href="https://github.com/LumioGames/LumioAgentSpec/stargazers"><img src="https://img.shields.io/github/stars/LumioGames/LumioAgentSpec?style=flat-square&color=7C8CFF&label=%E2%98%85" alt="LumioAgentSpec stars"></a>
 <img src="https://img.shields.io/badge/License-MIT-5DE2C6?style=flat-square" alt="MIT">
@@ -164,7 +164,7 @@ npm install @lumiogames/sdk
 node .spec/tools/lumio-pack.mjs dist my-game.zip
 ```
 
-> 同时支持用 **Claude Code**、**Codex**、**Cursor** 或 **DeepSeek Harness（DSH）** 直接驱动开发；多 Agent 协作规范可安装 `npx plugins add LumioGames/LumioAgentSpec`。
+> 同时支持用 **Claude Code**、**Codex**、**Cursor**、**OpenCode** 或 **DeepSeek Harness（DSH）** 直接驱动开发；多 Agent 协作规范可安装 `npx plugins add LumioGames/LumioAgentSpec`。
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/divider-dark.svg">
