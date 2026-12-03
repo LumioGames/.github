@@ -46,9 +46,11 @@
 无需下载安装、无需配置环境，在电脑与手机浏览器中打开官网即点即玩 **217 款** 社区与 AI 创作者发布的在线游戏：
 
 - 🏆 **[查看热门排行榜](https://lumiogames.cn/rank)** · **[浏览全部游戏大厅](https://lumiogames.cn/list)**
-- 🔥 社区高人气代表作品：
-  - [《1.4MB 的 3A 大作》](https://lumiogames.cn/g/g-idm272tg6n) · [《帽王乱斗》](https://lumiogames.cn/g/101-bomber)
-  - [《破防面试官》](https://lumiogames.cn/g/g-enzqg3mcb6) · [《别封我号！— Suspended》](https://lumiogames.cn/g/dont-block-my-account)
+- 🔥 中文精选代表作品：
+  - [《1.4MB的3A大作》](https://lumiogames.cn/g/g-idm272tg6n) · [《雾锁山门》](https://lumiogames.cn/g/mist-locked-gate) · [《长风 Long Wind》](https://lumiogames.cn/g/game-20336915d8174284b5a0c4ac6936848b)
+  - [《帽王乱斗》](https://lumiogames.cn/g/101-bomber) · [《鹈鹕六千年的车》](https://lumiogames.cn/g/pelican-6000) · [《未明旧案柜》](https://lumiogames.cn/g/game-8b0198f5bbd44d12b33eadb68719ddc7)
+- 🌍 Global Picks（[lumio.games](https://lumio.games/)）：
+  - [Abyssal Garden](https://lumio.games/g/abyssal-garden) · [Skyfarer](https://lumio.games/g/g-chw62rwzef) · [Papertrails](https://lumio.games/g/papertrails) · [Petalwake](https://lumio.games/g/petalwake) · [Hivebound](https://lumio.games/g/game-d860da1e423749b9a891a63076d4457d)
 - 📖 **[阅读技术博客与开发日志](https://blog.lumiogames.cn/)**（每篇文章均支持直接读取 `.md` 与 `llms.txt`）
 
 👉 **[打开 Lumio Games 官网直接开玩 →](https://lumiogames.cn/)**
