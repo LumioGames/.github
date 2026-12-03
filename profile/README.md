@@ -1,10 +1,13 @@
 <div align="center">
 
-<a href="https://github.com/LumioGames"><img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/hero.svg?v=5" width="100%" alt="LUMIO GAMES · Idea + Lumio + Agent + 游戏引擎 = 一个完整的商业化游戏 · PRESS START"></a>
+<a href="https://github.com/LumioGames"><img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/hero.svg?v=5" width="100%" alt="Lumio Games · Idea + Lumio Games + Agent + 游戏引擎 = 一个完整的商业化游戏 · PRESS START"></a>
 
-<a href="https://lumiogames.cn/?utm_source=github&utm_medium=org_readme&utm_campaign=site"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-lumiogames.cn-6171F0?style=for-the-badge" alt="官网 lumiogames.cn"></a>
-<a href="https://lumiogames.cn/studio/?utm_source=github&utm_medium=org_readme&utm_campaign=studio_hub"><img src="https://img.shields.io/badge/%E5%88%9B%E4%BD%9C%E4%B8%AD%E5%BF%83-lumiogames.cn%2Fstudio-5DE2C6?style=for-the-badge" alt="创作中心 lumiogames.cn/studio"></a>
-<a href="https://blog.lumio.games/?utm_source=github&utm_medium=org_readme"><img src="https://img.shields.io/badge/Blog-blog.lumio.games-FFB86B?style=for-the-badge" alt="Blog blog.lumio.games"></a>
+<a href="https://lumiogames.cn/"><img src="https://img.shields.io/badge/%E5%AE%98%E7%BD%91-lumiogames.cn-6171F0?style=for-the-badge" alt="官网 lumiogames.cn"></a>
+<a href="https://lumiogames.cn/studio/"><img src="https://img.shields.io/badge/%E5%88%9B%E4%BD%9C%E4%B8%AD%E5%BF%83-lumiogames.cn%2Fstudio-5DE2C6?style=for-the-badge" alt="创作中心 lumiogames.cn/studio"></a>
+<a href="https://blog.lumiogames.cn/"><img src="https://img.shields.io/badge/Blog-blog.lumiogames.cn-FFB86B?style=for-the-badge" alt="Blog blog.lumiogames.cn"></a>
+
+<p><strong>Lumio Games（lumiogames.cn）</strong>（中文别名：Lumio 游戏）是面向高质量、商业级 AI 游戏研发的 AI Native 游戏平台与工具生态：面向开发者，提供跨平台、跨引擎的公开工具链、完整 SDK 与免费免服务器托管；面向玩家，浏览器即点即玩。</p>
+<sub>中国大陆访问 <a href="https://lumiogames.cn/">lumiogames.cn</a> / <a href="https://blog.lumiogames.cn/">blog.lumiogames.cn</a> · 海外镜像 <a href="https://lumio.games/">lumio.games</a> / <a href="https://blog.lumio.games/">blog.lumio.games</a></sub>
 
 </div>
 
@@ -46,7 +49,7 @@
   <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/sec-why.svg" height="56" alt="为什么做 · WHY WE BUILD">
 </picture>
 
-**每天 10B Token，开源一套百人在线的体素 Gameplay 框架。**
+**每天 10B Token，源码公开一套百人在线的体素 Gameplay 框架。**
 
 我做了 10 年游戏引擎，熟悉游戏开发的每个流程、每一个模块。现在我要用 AI Native 的思想，重新梳理一套游戏开发的新规范。
 
@@ -79,7 +82,7 @@
 </tr>
 </table>
 
-希望有更多的人加入这段开源旅程。
+希望有更多的人加入这段公开研发与共创旅程。
 
 <br>
 
@@ -88,11 +91,11 @@
   <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/sec-special-moves.svg" height="56" alt="核心优势 · SPECIAL MOVES">
 </picture>
 
-<img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/pipeline.svg" width="100%" alt="开源才是最大的 UGC，一个人就是一个团队。完整的 AI Native 游戏研发生产管线 · 技术 / 策划 / 美术">
+<img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/pipeline.svg" width="100%" alt="源码公开赋能最大规模 UGC，一个人就是一个团队。完整的 AI Native 游戏研发生产管线 · 技术 / 策划 / 美术">
 
 | <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-engine.svg" width="28" align="absmiddle" alt=""> 技术 | <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-spec.svg" width="28" align="absmiddle" alt=""> 策划 | <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-art.svg" width="28" align="absmiddle" alt=""> 美术 | <img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-search.svg" width="28" align="absmiddle" alt=""> QA |
 | :-- | :-- | :-- | :-- |
-| **客户端 + 服务器 + 游戏，完整开源的解决方案** | **给 Agent 用的配置工作流** | **美术开发工作流** 🔒 | **AI 自动化测试框架** |
+| **客户端 + 服务器 + 游戏，完整源码公开的解决方案** | **给 Agent 用的配置工作流** | **美术开发工作流** 🔒 | **AI 自动化测试框架** |
 | **画面与逻辑分离** | **网页即工具** | | |
 | **不绑定引擎，迁得走** | | | |
 | **Rust + C# 的 DS 服务器，100 人同房** | | | |
@@ -181,6 +184,17 @@
 </td>
 </tr>
 </table>
+
+### 公开开发者工具链
+
+| 仓库 | 说明 | 许可 |
+| :-- | :-- | :-- |
+| **[LGUI](https://github.com/LumioGames/LGUI)** | 面向 AI Agent 的跨引擎游戏 UI 框架，不依赖引擎、支持浏览器预览与截图验收并可导出至 Unity | 源码公开（PolyForm Shield 1.0.0 + 附加许可） |
+| **[LumioTemplate](https://github.com/LumioGames/LumioTemplate)** | 面向 AI 编程（Claude Code / Codex / Cursor）的跨平台游戏开发脚手架 | 源码公开（PolyForm Shield 1.0.0 + 附加许可） |
+| **[Bowerbird](https://github.com/LumioGames/Bowerbird)** | 本地文件夹即资产库、支持 3D 预览与 MCP 接口的游戏资产管理器 | 源码公开（PolyForm Shield 1.0.0 + 附加许可） |
+| **[LumioSDK](https://github.com/LumioGames/LumioSDK)** | `@lumiogames/sdk` — 登录、云存档、排行榜、成就、公屏聊天与本地模拟器 | 源码公开（PolyForm Shield 1.0.0 + 附加许可） |
+| **[LumioAgentSpec](https://github.com/LumioGames/LumioAgentSpec)** | 多 Agent 规范驱动开发与对抗审查框架插件 | MIT |
+| **[LumioProfile](https://github.com/LumioGames/LumioProfile)** | 跨运行环境性能采集分析与 Perfetto 导出插件（浏览器 / Unity + PuerTS / Node） | MIT |
 
 <br>
 
