@@ -8,6 +8,7 @@
 <a href="https://lumiogames.cn/studio/"><img src="https://img.shields.io/badge/%E5%88%9B%E4%BD%9C%E4%B8%AD%E5%BF%83-%E5%85%8D%E8%B4%B9%E5%8F%91%E5%B8%83%E6%89%98%E7%AE%A1-5DE2C6?style=for-the-badge" alt="创作中心 免费发布托管"></a>
 <a href="https://lumiogames.cn/list"><img src="https://img.shields.io/badge/%E6%B8%B8%E6%88%8F%E5%A4%A7%E5%8E%85-217%20%E6%AC%BE%E5%8D%B3%E7%82%B9%E5%8D%B3%E7%8E%A9-FF7A90?style=for-the-badge" alt="游戏大厅 217 款即点即玩"></a>
 <a href="https://blog.lumiogames.cn/"><img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2-blog.lumiogames.cn-FFB86B?style=for-the-badge" alt="技术博客 blog.lumiogames.cn"></a>
+<a href="https://wiki.lumio.games/"><img src="https://img.shields.io/badge/Wiki-wiki.lumio.games-7C8CFF?style=for-the-badge" alt="Multilingual Wiki wiki.lumio.games"></a>
 <a href="https://lumio.games/"><img src="https://img.shields.io/badge/Global-lumio.games-1E2A3A?style=for-the-badge" alt="Global Mirror lumio.games"></a>
 
 <p>
@@ -17,7 +18,7 @@
 
 <sub>
   <strong>Lumio Games</strong> (<a href="https://lumio.games/">lumio.games</a>) is an AI-Native game development platform and cross-engine public toolchain built for commercial-grade games: source-available &amp; MIT tools for AI coding agents, full platform SDK, and free serverless hosting.<br>
-  中国大陆访问 <a href="https://lumiogames.cn/">lumiogames.cn</a>（已 ICP 备案）与 <a href="https://blog.lumiogames.cn/">blog.lumiogames.cn</a> · Overseas mirror: <a href="https://lumio.games/">lumio.games</a> &amp; <a href="https://blog.lumio.games/">blog.lumio.games</a>
+  中国大陆访问 <a href="https://lumiogames.cn/">lumiogames.cn</a>（已 ICP 备案）、<a href="https://blog.lumiogames.cn/">blog.lumiogames.cn</a> 与 <a href="https://wiki.lumiogames.cn/">wiki.lumiogames.cn</a> · Overseas mirror: <a href="https://lumio.games/">lumio.games</a>, <a href="https://blog.lumio.games/">blog.lumio.games</a> &amp; <a href="https://wiki.lumio.games/">wiki.lumio.games</a> (EN/JA/KO/ZH)
 </sub>
 
 </div>
@@ -52,6 +53,7 @@
 - 🌍 Global Picks（[lumio.games](https://lumio.games/)）：
   - [Abyssal Garden](https://lumio.games/g/abyssal-garden) · [Skyfarer](https://lumio.games/g/g-chw62rwzef) · [Papertrails](https://lumio.games/g/papertrails) · [Petalwake](https://lumio.games/g/petalwake) · [Hivebound](https://lumio.games/g/game-d860da1e423749b9a891a63076d4457d)
 - 📖 **[阅读技术博客与开发日志](https://blog.lumiogames.cn/)**（每篇文章均支持直接读取 `.md` 与 `llms.txt`）
+- 📚 **[开发者知识库《Vibe Games: All You Need》](https://wiki.lumiogames.cn/)**（58+ 篇 AI 游戏研发与全球 15 平台上架实战指南，海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/)，支持 `/docs/index.md` 与 `llms.txt`）
 
 👉 **[打开 Lumio Games 官网直接开玩 →](https://lumiogames.cn/)**
 
