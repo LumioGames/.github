@@ -8,7 +8,8 @@
 <a href="https://lumiogames.cn/studio/"><img src="https://img.shields.io/badge/%E5%88%9B%E4%BD%9C%E4%B8%AD%E5%BF%83-%E5%85%8D%E8%B4%B9%E5%8F%91%E5%B8%83%E6%89%98%E7%AE%A1-5DE2C6?style=for-the-badge" alt="创作中心 免费发布托管"></a>
 <a href="https://lumiogames.cn/list"><img src="https://img.shields.io/badge/%E6%B8%B8%E6%88%8F%E5%A4%A7%E5%8E%85-217%20%E6%AC%BE%E5%8D%B3%E7%82%B9%E5%8D%B3%E7%8E%A9-FF7A90?style=for-the-badge" alt="游戏大厅 217 款即点即玩"></a>
 <a href="https://blog.lumiogames.cn/"><img src="https://img.shields.io/badge/%E6%8A%80%E6%9C%AF%E5%8D%9A%E5%AE%A2-blog.lumiogames.cn-FFB86B?style=for-the-badge" alt="技术博客 blog.lumiogames.cn"></a>
-<a href="https://wiki.lumio.games/"><img src="https://img.shields.io/badge/Wiki-wiki.lumio.games-7C8CFF?style=for-the-badge" alt="Multilingual Wiki wiki.lumio.games"></a>
+<a href="https://wiki.lumiogames.cn/docs/index.html"><img src="https://img.shields.io/badge/%E5%8F%91%E8%A1%8C%E7%9F%A5%E8%AF%86%E5%BA%93-wiki.lumiogames.cn-7C8CFF?style=for-the-badge" alt="全球 20 平台开放知识库 wiki.lumiogames.cn"></a>
+<a href="https://wiki.lumio.games/docs/index.html"><img src="https://img.shields.io/badge/Global%20Wiki-wiki.lumio.games-5B6EE1?style=for-the-badge" alt="Multilingual Wiki wiki.lumio.games"></a>
 <a href="https://lumio.games/"><img src="https://img.shields.io/badge/Global-lumio.games-1E2A3A?style=for-the-badge" alt="Global Mirror lumio.games"></a>
 
 <p>
@@ -53,7 +54,7 @@
 - 🌍 Global Picks（[lumio.games](https://lumio.games/)）：
   - [Abyssal Garden](https://lumio.games/g/abyssal-garden) · [Skyfarer](https://lumio.games/g/g-chw62rwzef) · [Papertrails](https://lumio.games/g/papertrails) · [Petalwake](https://lumio.games/g/petalwake) · [Hivebound](https://lumio.games/g/game-d860da1e423749b9a891a63076d4457d)
 - 📖 **[阅读技术博客与开发日志](https://blog.lumiogames.cn/)**（每篇文章均支持直接读取 `.md` 与 `llms.txt`）
-- 📚 **[开发者知识库《Vibe Games: All You Need》](https://wiki.lumiogames.cn/)**（58+ 篇 AI 游戏研发与全球 15 平台上架实战指南，海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/)，支持 `/docs/index.md` 与 `llms.txt`）
+- 📚 **[开放发行知识库《Vibe Games: All You Need》](https://wiki.lumiogames.cn/docs/index.html)**（68 篇全球 **20 平台**〔国内 8 + 海外 12〕账号、提审、55 条打回复盘与变现实战，附 [AI Agent 决策提示词](https://wiki.lumiogames.cn/docs/ai-prompt-quickstart.html)；海外 4 语：[wiki.lumio.games](https://wiki.lumio.games/docs/index.html)，支持 `/docs/<slug>.md` 与 `llms.txt`）
 
 👉 **[打开 Lumio Games 官网直接开玩 →](https://lumiogames.cn/)**
 
@@ -147,6 +148,30 @@
 
 <a href="https://github.com/LumioGames/LumioProfile/stargazers"><img src="https://img.shields.io/github/stars/LumioGames/LumioProfile?style=flat-square&color=7C8CFF&label=%E2%98%85" alt="LumioProfile stars"></a>
 <img src="https://img.shields.io/badge/License-MIT-5DE2C6?style=flat-square" alt="MIT">
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/LumioGames/LGHotfix"><img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-levelup.svg" width="64" align="left" alt=""></a>
+
+### [LGHotfix](https://github.com/LumioGames/LGHotfix) <sub>🔄 跨平台热更新 · Apache-2.0 开源</sub>
+
+跨平台 TypeScript 游戏热更新与签名分包套件（`@lumiogames/update-kit`）：支持启动时版本锁定、Ed25519 签名校验与国内/海外双区域 CDN 发布，原生适配 Claude Code / Codex / Cursor / DSH。
+
+<a href="https://github.com/LumioGames/LGHotfix/stargazers"><img src="https://img.shields.io/github/stars/LumioGames/LGHotfix?style=flat-square&color=7C8CFF&label=%E2%98%85" alt="LGHotfix stars"></a>
+<img src="https://img.shields.io/badge/License-Apache--2.0-5DE2C6?style=flat-square" alt="Apache-2.0">
+
+</td>
+<td width="50%" valign="top">
+<a href="https://wiki.lumiogames.cn/docs/index.html"><img src="https://raw.githubusercontent.com/LumioGames/.github/main/profile/assets/icon-workflow.svg" width="64" align="left" alt=""></a>
+
+### [Vibe Games: All You Need](https://wiki.lumiogames.cn/docs/index.html) <sub>📚 全球 20 平台开放发行知识库</sub>
+
+68 篇 × 4 语种（ZH/EN/JA/KO）全免费公开实战手册：国内 8 平台 + 海外 12 平台开号、免软著/备案、55 条真实打回复盘与广告收款，提供 `/docs/<slug>.md` 与 `llms.txt` 供 AI Agent 直读决策。
+
+<a href="https://wiki.lumiogames.cn/docs/ai-prompt-quickstart.html"><img src="https://img.shields.io/badge/AI%20Agent-%E6%8F%90%E7%A4%BA%E8%AF%8D%E9%80%9F%E6%9F%A5-6171F0?style=flat-square" alt="AI Agent 提示词速查"></a>
+<a href="https://wiki.lumio.games/llms.txt"><img src="https://img.shields.io/badge/llms.txt-4%20Languages-FFB86B?style=flat-square" alt="llms.txt"></a>
 
 </td>
 </tr>
@@ -250,7 +275,8 @@ node .spec/tools/lumio-pack.mjs dist my-game.zip
   官网（国内）：<a href="https://lumiogames.cn/">lumiogames.cn</a> ·
   创作中心：<a href="https://lumiogames.cn/studio/">lumiogames.cn/studio</a> ·
   技术博客：<a href="https://blog.lumiogames.cn/">blog.lumiogames.cn</a> ·
-  海外镜像：<a href="https://lumio.games/">lumio.games</a> ·
+  开放知识库：<a href="https://wiki.lumiogames.cn/docs/index.html">wiki.lumiogames.cn</a> ·
+  海外镜像：<a href="https://lumio.games/">lumio.games</a> / <a href="https://wiki.lumio.games/docs/index.html">wiki.lumio.games</a> ·
   <a href="https://lumiogames.cn/llms.txt">llms.txt</a>
 </sub>
 
