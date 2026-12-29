@@ -179,6 +179,12 @@
 
 <br>
 
+### 🧰 免费浏览器工具 & 精选技术实测 · Free Dev Tools & Deep-Dive Guides
+
+- **Free Browser Dev Tools (Zero Login)**: [PNG Alpha & Halo Checker](https://lumio.games/tools/alpha-checker.html) ([中文](https://lumiogames.cn/tools/alpha-checker.html)) · [20-Platform Publishing Calculator](https://lumio.games/tools/publish-calculator.html) ([中文](https://lumiogames.cn/tools/publish-calculator.html)) · [H5 / WebGPU Bundle Checker](https://lumio.games/tools/h5-bundle-check.html) ([中文](https://lumiogames.cn/tools/h5-bundle-check.html)) · [All Dev Tools](https://lumio.games/tools/)
+- **Interactive 3D Lighting Study (MIT)**: [One Scene, Ten Moods — Three.js & WebGL2 Lighting Study](https://blog.lumio.games/lighting/) ([中文专题](https://blog.lumiogames.cn/lighting/) · [GitHub `lumio-lighting`](https://github.com/LumioGames/lumio-lighting))
+- **Flagship Guides & Open Wiki**: [20-Platform Publishing Wiki](https://wiki.lumio.games/docs/index.html) ([Launch Post](https://blog.lumio.games/posts/vibe-game-wiki.html) · [中文](https://blog.lumiogames.cn/posts/vibe-game-wiki.html)) · [Three.js Lighting Benchmarks](https://blog.lumio.games/posts/lighting.html) ([中文](https://blog.lumiogames.cn/posts/lighting.html)) · [AI Game Dev Skills & MCP Stack](https://blog.lumio.games/posts/ai-game-skills.html) ([中文](https://blog.lumiogames.cn/posts/ai-game-skills.html))
+
 ### ⚡ 3 分钟开始：用 AI Agent 做游戏并免费上线官网
 
 ```bash
@@ -276,7 +282,7 @@ node .spec/tools/lumio-pack.mjs dist my-game.zip
   创作中心：<a href="https://lumiogames.cn/studio/">lumiogames.cn/studio</a> ·
   技术博客：<a href="https://blog.lumiogames.cn/">blog.lumiogames.cn</a> ·
   开放知识库：<a href="https://wiki.lumiogames.cn/docs/index.html">wiki.lumiogames.cn</a> ·
-  海外镜像：<a href="https://lumio.games/">lumio.games</a> / <a href="https://wiki.lumio.games/docs/index.html">wiki.lumio.games</a> ·
+  海外镜像：<a href="https://lumio.games/">lumio.games</a> / <a href="https://lumio.games/tools/">lumio.games/tools</a> / <a href="https://blog.lumio.games/lighting/">blog.lumio.games/lighting</a> / <a href="https://wiki.lumio.games/docs/index.html">wiki.lumio.games</a> ·
   <a href="https://lumiogames.cn/llms.txt">llms.txt</a>
 </sub>
 
